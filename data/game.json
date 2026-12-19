@@ -1,0 +1,733 @@
+{
+  "meta": {
+    "source": "Kick Rocks! game bible",
+    "bibleLastUpdated": "2026-12-18",
+    "note": "Player-facing facts only. Roblox product IDs, place IDs, universe IDs, and team account details are private and are not stored here."
+  },
+  "game": {
+    "name": "Kick Rocks! 🎁 FREE GEMS",
+    "shortName": "Kick Rocks!",
+    "platform": "Roblox",
+    "genre": "Gemstone mining sim built on the rock kick loop",
+    "pitch": "You are a miner who kicks giant rocks. Each kick breaks the rock open and drops gemstones. You place your gems on podiums on your plot to earn cash every second. Cash buys bigger kicks and faster speed, which reach bigger rocks with rarer gems. When progress slows, you rebirth for a permanent cash multiplier.",
+    "oneLiner": "Kick rocks, collect gemstones, place them on your plot to make cash, and rebirth for bigger multipliers.",
+    "status": {
+      "published": false,
+      "label": "coming soon",
+      "latestSavedBuild": 386
+    }
+  },
+  "links": {
+    "group": "https://www.roblox.com/share/g/6812421",
+    "groupName": "Innov8ive",
+    "discordInvite": "https://discord.gg/KRzg69y",
+    "gamePage": null
+  },
+  "discord": {
+    "serverName": "Kick Rocks!",
+    "serverId": "1583681830450897009",
+    "modLogChannel": "mod-log",
+    "channels": [
+      {
+        "key": "welcome",
+        "name": "welcome",
+        "topic": "Welcome to Kick Rocks! Start here: rules, how to play, FAQ, and links.",
+        "mode": "read-only"
+      },
+      {
+        "key": "announcements",
+        "name": "announcements",
+        "topic": "Launch news and Kick Rocks! updates.",
+        "mode": "read-only"
+      },
+      {
+        "key": "rules",
+        "name": "rules",
+        "topic": "Server rules. Read these first.",
+        "mode": "read-only"
+      },
+      {
+        "key": "how_to_play",
+        "name": "how-to-play",
+        "topic": "How to play Kick Rocks!.",
+        "mode": "read-only"
+      },
+      {
+        "key": "faq",
+        "name": "faq",
+        "topic": "Kick Rocks! FAQ: prices, rebirth, spins, VIP and more.",
+        "mode": "read-only"
+      },
+      {
+        "key": "sneak_peeks",
+        "name": "sneak-peeks",
+        "topic": "Screenshots and clips for Kick Rocks!.",
+        "mode": "open"
+      },
+      {
+        "key": "bugs",
+        "name": "bugs",
+        "topic": "Report bugs you find in Kick Rocks!.",
+        "mode": "open"
+      },
+      {
+        "key": "suggestions",
+        "name": "suggestions",
+        "topic": "Share ideas for Kick Rocks!.",
+        "mode": "open"
+      },
+      {
+        "key": "general",
+        "name": "general",
+        "topic": "Talk about Kick Rocks! with the community.",
+        "mode": "open"
+      },
+      {
+        "key": "commands",
+        "name": "commands",
+        "topic": "Use bot slash commands here, like /status, /faq, and /prices. They also work in every other channel.",
+        "mode": "read-only"
+      },
+      {
+        "key": "off_topic",
+        "name": "off-topic",
+        "topic": "Chat about other things.",
+        "mode": "open"
+      },
+      {
+        "key": "roles",
+        "name": "roles",
+        "topic": "Get ping roles here. Read how roles work.",
+        "mode": "read-only"
+      },
+      {
+        "key": "mod_log",
+        "name": "mod-log",
+        "topic": "Private staff channel. Reports and warnings land here.",
+        "mode": "staff"
+      }
+    ],
+    "roles": [
+      {
+        "key": "moderator",
+        "name": "Moderator",
+        "color": "#E74C3C",
+        "hoist": true,
+        "mentionable": false,
+        "permissions": [
+          "ManageMessages",
+          "ModerateMembers",
+          "KickMembers",
+          "ReadMessageHistory",
+          "AddReactions"
+        ],
+        "description": "Keeps the server safe. Can warn members."
+      },
+      {
+        "key": "tester",
+        "name": "Tester",
+        "color": "#5BC0EB",
+        "hoist": true,
+        "mentionable": false,
+        "description": "For verified Kick Rocks! testers. Given by staff."
+      },
+      {
+        "key": "developer",
+        "name": "Developer",
+        "color": "#9B59B6",
+        "hoist": false,
+        "mentionable": false,
+        "description": "For verified Kick Rocks! developers. Given by staff."
+      },
+      {
+        "key": "vip",
+        "name": "VIP",
+        "color": "#F1C40F",
+        "hoist": false,
+        "mentionable": false,
+        "description": "For verified V.I.P. game pass holders. Given by staff."
+      },
+      {
+        "key": "announcements_ping",
+        "name": "Announcements ping",
+        "color": "#3498DB",
+        "hoist": false,
+        "mentionable": true,
+        "selfAssignable": true,
+        "pingLabel": "Announcements",
+        "description": "Pings for launch news and big updates."
+      },
+      {
+        "key": "game_updates_ping",
+        "name": "Game updates ping",
+        "color": "#2ECC71",
+        "hoist": false,
+        "mentionable": true,
+        "selfAssignable": true,
+        "pingLabel": "Game updates",
+        "description": "Pings for new builds and game changes."
+      }
+    ]
+  },
+  "serverRules": [
+    {
+      "title": "Be kind",
+      "text": "No harassment, hate, slurs, or personal attacks."
+    },
+    {
+      "title": "Use the right channel",
+      "text": "Keep posts on topic. Use #off-topic for random chat."
+    },
+    {
+      "title": "No invite links or scam links",
+      "text": "Discord invites and scam links are removed by the bot and logged for moderators."
+    },
+    {
+      "title": "No fake free Robux or fake giveaways",
+      "text": "Kick Rocks! never promises free Robux, free items outside the game, or giveaways that do not exist. Do not claim to be staff."
+    },
+    {
+      "title": "Keep private things private",
+      "text": "Do not share player data, admin tools, or private store or product IDs."
+    },
+    {
+      "title": "Keep it safe",
+      "text": "No NSFW, illegal, or dangerous content."
+    },
+    {
+      "title": "Report problems to staff",
+      "text": "Use the Report a problem button in #welcome. Post bugs in #bugs and ideas in #suggestions."
+    },
+    {
+      "title": "Follow Discord and Roblox rules",
+      "text": "The Discord Terms of Service and Roblox Terms of Use apply here."
+    },
+    {
+      "title": "Staff word is final",
+      "text": "Moderators can warn or remove members who break these rules."
+    }
+  ],
+  "loop": [
+    "Kick a rock. It cracks and drops gems.",
+    "Place gems on your plot podiums. They earn cash per second, even while offline.",
+    "Spend cash on Speed upgrades to run faster between rocks. The old cash shop for Kick Power is disabled.",
+    "Lift weights to train Kick Power. The 2x Kick Power pass is the only other source.",
+    "Rebirth to get a permanent +1 cash multiplier. Rebirth resets progress.",
+    "Chase rarer gemstones and mutations, fill the Index, and climb the leaderboards."
+  ],
+  "systems": {
+    "kicking": {
+      "summary": "The kick is the main action. Higher Kick Power reaches bigger rocks. Rock tiers open up rarer gemstones."
+    },
+    "gemstones": {
+      "summary": "Gems are placed on plot podiums to earn cash.",
+      "index": "The Index (HUD button) lists every gemstone with its income value, plus locked cards for gems not found yet.",
+      "tracking": "Gems found are tracked per player.",
+      "confirmedNames": [
+        "Amethyst",
+        "Golden Ruby"
+      ]
+    },
+    "mutations": {
+      "summary": "Gems can roll a mutation that multiplies their cash value.",
+      "knownTiers": "Golden up to Rainbow.",
+      "confirmedExample": "Rainbow is reported as up to x30 cash value.",
+      "index": "The Index has a tab for each mutation, and shows which ones the player has discovered.",
+      "notConfirmed": "The full list of 9 mutation names and their multipliers is not confirmed yet. We will not quote numbers until they are checked."
+    },
+    "plot": {
+      "summary": "Each player owns a plot with podiums for gems and a wooden sign that shows the owner name.",
+      "vipSign": "A gold [VIP] tag shows on plot owner signs for VIP pass buyers, even when the buyer is offline.",
+      "look": "Plots sit in rows on green grass in front of a tall wall of orange cliffs with green tops."
+    },
+    "kickPower": {
+      "summary": "Kick Power comes from only two places: lifting weights and the 2x Kick Power pass. The old cash shop for Kick Power is disabled.",
+      "cap": 50000,
+      "capNote": "Every Kick Power source stops at 50,000.",
+      "weightsResetOnRebirth": true
+    },
+    "weights": {
+      "summary": "Lifting a weight trains Kick Power over time. A heavier weight gives more Kick Power per second.",
+      "shopCount": 12,
+      "range": "Wooden Stick up to Giant Gold Star Barbell.",
+      "namesSeen": [
+        "Wooden Stick",
+        "Stone Block",
+        "Golden Barbell",
+        "Bone Barbell (from the wheel)"
+      ],
+      "notConfirmed": "The exact names and prices of all 12 weights are not confirmed yet."
+    },
+    "speed": {
+      "summary": "Speed upgrades cost cash and raise run speed. Each level costs more than the last.",
+      "cap": 55,
+      "notConfirmed": "Exact speed upgrade costs are not confirmed yet."
+    },
+    "rebirth": {
+      "summary": "Rebirth gives a permanent +1 to the cash multiplier.",
+      "resets": [
+        "money",
+        "Kick Power",
+        "speed",
+        "weights",
+        "gems",
+        "base upgrades"
+      ],
+      "multiplierGain": 1,
+      "skip": "Rebirth Skip (Robux) keeps Kick Power only. Price not confirmed yet.",
+      "kickPowerNeeded": [
+        500,
+        2000,
+        4500,
+        8000,
+        12500,
+        18000,
+        24500,
+        32000,
+        40500,
+        50000
+      ],
+      "kickPowerAfterTen": 50000,
+      "warning": "The game warns players that rebirth wipes progress."
+    },
+    "offlineCash": {
+      "summary": "While away, placed gems keep paying cash at a reduced share of their normal income.",
+      "shareBasePercent": 10,
+      "sharePerRebirthPercent": 2,
+      "shareMaxPercent": 30,
+      "shareMaxAtRebirths": 10,
+      "maxHours": 8,
+      "minSeconds": 60,
+      "window": "A \"Welcome Back\" window shows the total, the time away, the rebirth share, and a claim button.",
+      "boost": "An x10 Offline Cash product boosts the claim."
+    },
+    "dailySpin": {
+      "summary": "A prize wheel stands in the lobby. Walk to it, press E, and spin.",
+      "freeSpinEveryHours": 24,
+      "timerNote": "Players get 1 free spin every 24 hours. The timer starts from the player's first spin.",
+      "prizesNote": "Prizes are only gems, cash, and boosts like the paid ones. No speed or weights.",
+      "prizes": [
+        {
+          "prize": "Cash (small)",
+          "odds": "10%"
+        },
+        {
+          "prize": "Cash (common, also the fallback)",
+          "odds": "about 36% total across the two cash prizes"
+        },
+        {
+          "prize": "Amethyst",
+          "odds": "22%"
+        },
+        {
+          "prize": "x2 Kick Power for 15 minutes",
+          "odds": "20%"
+        },
+        {
+          "prize": "x2 Cash",
+          "odds": "18%"
+        },
+        {
+          "prize": "x2 Gemstone Luck",
+          "odds": "8%"
+        },
+        {
+          "prize": "x2 Mutation Luck",
+          "odds": "3%"
+        },
+        {
+          "prize": "Golden Ruby",
+          "odds": "2%"
+        },
+        {
+          "prize": "x2 Server Luck",
+          "odds": "1%"
+        }
+      ],
+      "fallback": "If a prize cannot be given, the spin pays cash instead.",
+      "billboard": "The wheel has no floating billboard label. It shows only the prize images and clear labels.",
+      "oddsNote": "Cash odds are listed as about 36% in total for the two cash prizes. The exact split is not confirmed yet."
+    },
+    "freeGift": {
+      "summary": "A FREE GIFT model sits near the lobby (Gold Test model).",
+      "contents": "The exact Free Gift contents are not confirmed yet. It is an in-game gift, not Robux."
+    },
+    "tutorial": {
+      "summary": "Finish the tutorial to earn a $1,000 bonus.",
+      "bonusCash": 1000,
+      "bonusNote": "That is $1,000 in game cash, not Robux.",
+      "teaches": [
+        "kick rocks",
+        "place gems on podiums",
+        "kick farther for rarer gems",
+        "rebirth adds +1 multiplier",
+        "mutations boost value"
+      ],
+      "notConfirmed": "The exact tutorial step text is not confirmed yet."
+    },
+    "leaderboards": {
+      "summary": "Three world leaderboards stand near the lobby.",
+      "boards": [
+        "Top Rebirths",
+        "Top Robux Spent",
+        "Top Time Played"
+      ],
+      "vipNote": "VIP buyers show gold [VIP] on leaderboards even when offline. The server checks ownership and caches the result."
+    }
+  },
+  "vip": {
+    "name": "V.I.P. game pass",
+    "priceRobux": 249,
+    "tag": "[VIP]",
+    "color": "gold",
+    "showsOn": [
+      "Chat messages",
+      "The custom player list (top right \"Players (n)\" button, or Tab)",
+      "Overhead nametag above the head (hidden while in gem form)",
+      "Plot owner signs",
+      "All three world leaderboards, including offline buyers"
+    ],
+    "rank": "VIP rank is below Developer and Tester, above everyone else."
+  },
+  "prefixes": {
+    "groupName": "Innov8ive",
+    "groupRoles": [
+      "Guest",
+      "Member",
+      "Tester",
+      "Developer",
+      "Co-Own",
+      "Owner"
+    ],
+    "order": [
+      "DEV",
+      "TESTER",
+      "VIP"
+    ],
+    "items": [
+      {
+        "prefix": "[DEV]",
+        "role": "Developer group role",
+        "color": "purple",
+        "priority": 3
+      },
+      {
+        "prefix": "[TESTER]",
+        "role": "Tester group role",
+        "color": "light blue",
+        "priority": 2
+      },
+      {
+        "prefix": "[VIP]",
+        "role": "VIP pass holders",
+        "color": "gold",
+        "priority": 1
+      }
+    ],
+    "rule": "Priority is DEV > TESTER > VIP. A player with a role shows the role prefix in place of VIP.",
+    "shownOn": [
+      "chat",
+      "overhead tag",
+      "player list",
+      "plot signs",
+      "leaderboards"
+    ],
+    "roleCheck": "Roles are checked by role name or role ID since both roles sit at rank 1.",
+    "roleCheckMinutes": 12,
+    "vipCheckHours": 6
+  },
+  "store": {
+    "currency": "Robux",
+    "supportNote": "Purchases are Robux only, through Roblox. Refunds are handled by Roblox support.",
+    "gamePasses": [
+      {
+        "name": "x2 Cash",
+        "priceRobux": 199
+      },
+      {
+        "name": "2x Kick Power",
+        "priceRobux": 199
+      },
+      {
+        "name": "V.I.P.",
+        "priceRobux": 249
+      },
+      {
+        "name": "Mutation Luck",
+        "priceRobux": 99
+      },
+      {
+        "name": "Gemstone Luck",
+        "priceRobux": 99
+      }
+    ],
+    "gemPacks": [
+      {
+        "name": "Quartz",
+        "priceRobux": 24
+      },
+      {
+        "name": "Amethyst",
+        "priceRobux": 89
+      },
+      {
+        "name": "Sapphire",
+        "priceRobux": 249
+      },
+      {
+        "name": "Diamond",
+        "priceRobux": 899
+      }
+    ],
+    "cashPackPricesRobux": [
+      5,
+      19,
+      49,
+      99,
+      199
+    ],
+    "serverLuckPricesRobux": [
+      99,
+      399,
+      1199
+    ],
+    "otherProducts": [
+      {
+        "name": "x10 Offline Cash",
+        "priceRobux": 99,
+        "note": "Boosts the Welcome Back claim."
+      },
+      {
+        "name": "Rebirth Skip",
+        "priceRobux": null,
+        "note": "Available in the store. Keeps Kick Power only. Price not confirmed yet."
+      },
+      {
+        "name": "Spin packages",
+        "priceRobux": null,
+        "note": "Paid spins are sold in the store. Prices not confirmed yet."
+      }
+    ],
+    "boostNote": "Boosts stack as multipliers. Server Luck helps the whole server."
+  },
+  "world": {
+    "mapLook": "Green grass floor, flat wooden walkways, rows of plots with raised tan bases, a tall wall of orange blocky cliffs with green tops, and a bright blue sky with a few white clouds.",
+    "portal": "There is a portal ring in the lobby. It is a doorway for future content. The next world is not live yet.",
+    "locations": [
+      {
+        "name": "Spin wheel",
+        "studs": [
+          748,
+          8,
+          341
+        ]
+      },
+      {
+        "name": "Portal",
+        "studs": [
+          751,
+          6,
+          118
+        ]
+      },
+      {
+        "name": "Plots row",
+        "studs": "x = 784, z = 136, 182, 228, 274, 320"
+      },
+      {
+        "name": "Weights shop",
+        "studs": [
+          720,
+          6,
+          193
+        ]
+      },
+      {
+        "name": "Speed shop",
+        "studs": [
+          720,
+          6,
+          271
+        ]
+      },
+      {
+        "name": "Sell NPC stand",
+        "studs": [
+          721,
+          7,
+          339
+        ]
+      },
+      {
+        "name": "Leaderboards",
+        "studs": [
+          [722, 9, 165],
+          [726, 9, 148],
+          [730, 9, 131]
+        ]
+      },
+      {
+        "name": "Free gift",
+        "studs": [
+          714,
+          3,
+          306
+        ]
+      }
+    ]
+  },
+  "brand": {
+    "nameRule": "The name is always \"Kick Rocks!\". Keep the exclamation mark.",
+    "logoStyle": "Big bold yellow/orange letters with a dark outline and drop shadow.",
+    "thumbnailStyle": "Bright, high contrast, saturated cartoon game art, real Roblox look.",
+    "character": "Classic Roblox bacon hair character. Keep character detail broad.",
+    "emoji": "🎁 FREE GEMS, rock and gem themes.",
+    "vibe": "Fun, quick, simple words. Talk like a player, not a corporate account.",
+    "marketing": "Lead with the free daily spin and free gems in marketing. Keep paid ads on hold until retention is measured."
+  },
+  "notConfirmed": [
+    "Full list of gemstones, tiers, and income values",
+    "Full list of the 9 mutation names and their multipliers",
+    "Exact names and prices of all 12 weights and speed upgrade costs",
+    "Whether hourly events (Stadium, Disco, Void, Fire, Virus) are in the live game",
+    "Exact tutorial step text and the Free Gift contents",
+    "Whether the portal goes anywhere yet"
+  ],
+  "faqTopics": [
+    {
+      "key": "how-to-play",
+      "label": "How to play",
+      "description": "The core loop in six steps."
+    },
+    {
+      "key": "gems",
+      "label": "Gemstones and the Index",
+      "description": "Gems, the Index, rock tiers, and your plot."
+    },
+    {
+      "key": "speed",
+      "label": "Speed",
+      "description": "How Speed upgrades work and the run speed cap."
+    },
+    {
+      "key": "prices",
+      "label": "Prices",
+      "description": "Game passes and packs in Robux."
+    },
+    {
+      "key": "rebirth",
+      "label": "Rebirth",
+      "description": "What resets, the +1 multiplier, and Kick Power needed."
+    },
+    {
+      "key": "daily-spin",
+      "label": "Daily spin",
+      "description": "Free spin timer, prizes, and odds."
+    },
+    {
+      "key": "vip",
+      "label": "VIP",
+      "description": "Price and where the gold [VIP] tag shows."
+    },
+    {
+      "key": "prefixes",
+      "label": "Prefixes",
+      "description": "[DEV], [TESTER], and [VIP] priority and colors."
+    },
+    {
+      "key": "kick-power",
+      "label": "Kick Power",
+      "description": "How to train it, the cap, and the weights."
+    },
+    {
+      "key": "mutations",
+      "label": "Mutations",
+      "description": "What is confirmed and what is not."
+    },
+    {
+      "key": "offline-cash",
+      "label": "Offline cash",
+      "description": "Offline share, time limit, and boost."
+    },
+    {
+      "key": "free-gift",
+      "label": "Free gift and tutorial",
+      "description": "The FREE GIFT model and the tutorial bonus."
+    },
+    {
+      "key": "leaderboards",
+      "label": "Leaderboards",
+      "description": "The three world leaderboards."
+    },
+    {
+      "key": "release-status",
+      "label": "Release status",
+      "description": "Published or not, plus the latest saved build."
+    },
+    {
+      "key": "world",
+      "label": "World and portal",
+      "description": "What the lobby looks like and where the portal goes."
+    },
+    {
+      "key": "not-confirmed",
+      "label": "Not confirmed yet",
+      "description": "Facts we will not quote until they are checked."
+    }
+  ],
+  "moderation": {
+    "staffBypassRoles": [
+      "Moderator"
+    ],
+    "blockedLinks": [
+      {
+        "type": "invite",
+        "label": "Discord invite link",
+        "reason": "Posted a Discord invite link",
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?(?:discord\\.gg|discord\\.com\\/invite|discordapp\\.com\\/invite|discord\\.me|discord\\.io|discord\\.li)\\/[a-z0-9-]+"
+      },
+      {
+        "type": "scam",
+        "label": "fake Robux link",
+        "reason": "Posted a scam link (fake Robux site)",
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?(?:free[-_.]?robux|robux[-_.]?(?:generator|gen|hack|gift|gifts|giveaway|reward|rewards)|claim[-_.]?robux)[a-z0-9-]*\\.[a-z]{2,}(?:\\/[^\\s<>]*)?"
+      },
+      {
+        "type": "scam",
+        "label": "fake Nitro link",
+        "reason": "Posted a scam link (fake Nitro site)",
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?(?:discord[-_.]?(?:nitro|gift|gifts)|free[-_.]?nitro|nitro[-_.]?(?:gift|gifts|generator|giveaway))[a-z0-9-]*\\.[a-z]{2,}(?:\\/[^\\s<>]*)?"
+      },
+      {
+        "type": "scam",
+        "label": "fake Steam link",
+        "reason": "Posted a scam link (fake Steam site)",
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?(?:steamcommunlty|steamcommunnity|steamcomunity|steamcomnunity|stearncommunity|steamcommunitty)\\.[a-z]{2,}(?:\\/[^\\s<>]*)?"
+      },
+      {
+        "type": "scam",
+        "label": "fake Steam gift link",
+        "reason": "Posted a scam link (fake Steam gift page)",
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?steamcommunity\\.com\\/(?:gift|gifts)\\/[^\\s<>]+"
+      },
+      {
+        "type": "scam",
+        "label": "fake Roblox gift link",
+        "reason": "Posted a scam link (fake Roblox gift site)",
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?(?:rbx|roblox|blox)[-_.]?(?:gift|gifts|free|promo|reward|rewards|generator|giveaway)[a-z0-9-]*\\.[a-z]{2,}(?:\\/[^\\s<>]*)?"
+      },
+      {
+        "type": "scam",
+        "label": "fake Roblox login link",
+        "reason": "Posted a scam link (fake Roblox login page)",
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?(?:rblx|roblox|rbx)[-_.]?(?:login|verify|verification|security|support|account|accounts)[a-z0-9-]*\\.[a-z]{2,}(?:\\/[^\\s<>]*)?"
+      },
+      {
+        "type": "scam",
+        "label": "fake free gift link",
+        "reason": "Posted a scam link (fake free gift site)",
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?(?:claim|gift|reward|promo|free)[-_.]?(?:robux|gems|gem|nitro|gift[-_.]?cards?|giftcards?)[a-z0-9-]*\\.[a-z]{2,}(?:\\/[^\\s<>]*)?"
+      }
+    ]
+  }
+}
