@@ -1,0 +1,19 @@
+{
+  "name": "kick-rocks-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord bot for the Roblox game Kick Rocks! It sets up the server and answers game questions from one data file.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "setup": "node src/setup-cli.js",
+    "check": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
