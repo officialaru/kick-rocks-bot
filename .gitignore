@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+data/runtime/
+*.log
+npm-debug.log*
+
+# zip handoff archive
+kick-rocks-bot.zip
